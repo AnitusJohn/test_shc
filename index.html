@@ -98,10 +98,156 @@
   -o-transition: all 200ms ease;
   transition: all 200ms ease;
 }
-.cnt_blue_sec{
+.cnt_blue_sec {
     background-image: url('./images/banner/old-church-gummidipoondi-.png');
-background-repeat: no-repeat;
+    background-repeat: no-repeat;
 }
+/* Full width church background */
+.cnt_blue_sec.services {
+    width: 100%;
+    min-height: 500px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url('./images/banner/old-church-gummidipoondi-.png');
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Keep content above background */
+.cnt_blue_sec.services .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Remove conflicting parallax background */
+.cnt_blue_sec.services .services_background {
+    display: none;
+}
+
+    /* Today's Tamil Mass Readings */
+    .daily-word-section {
+        padding: 72px 0;
+        background: linear-gradient(135deg, #fffaf0 0%, #f7efe0 55%, #fff 100%);
+    }
+    .daily-word-card {
+        max-width: 1040px;
+        margin: 28px auto 0;
+        padding: clamp(24px, 4vw, 46px);
+        background: #fff;
+        border: 1px solid rgba(158, 113, 7, .25);
+        border-radius: 18px;
+        box-shadow: 0 14px 40px rgba(42, 28, 8, .09);
+        position: relative;
+        overflow: hidden;
+    }
+    .daily-word-card::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 6px;
+        background: linear-gradient(#e40505, #d5a52b);
+    }
+    .daily-word-kicker {
+        color: #a27412;
+        font-weight: 700;
+        letter-spacing: .08em;
+        font-size: 13px;
+        text-transform: uppercase;
+        text-align: center;
+    }
+    .daily-word-heading {
+        color: #35230d;
+        text-align: center;
+        font-weight: 800;
+        margin: 8px 0;
+    }
+    .daily-word-date {
+        color: #74634a;
+        text-align: center;
+        margin-bottom: 28px;
+        font-weight: 600;
+    }
+    .daily-reading-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+    .daily-reading-item {
+        background: #fffaf1;
+        border: 1px solid #efe2c8;
+        border-radius: 12px;
+        padding: 20px;
+    }
+    .daily-reading-item h3 {
+        color: #a3261b;
+        font-size: 17px;
+        font-weight: 800;
+        margin: 0 0 9px;
+    }
+    .daily-reading-item p {
+        color: #342b20;
+        font-size: 17px;
+        line-height: 1.7;
+        margin: 0;
+    }
+    .daily-word-reflection {
+        margin-top: 20px;
+        padding: 20px 22px;
+        border-radius: 12px;
+        background: #3b2b18;
+        color: #fff;
+        text-align: center;
+        line-height: 1.8;
+    }
+    .daily-word-reflection strong {
+        color: #f2ce78;
+        display: block;
+        margin-bottom: 5px;
+    }
+    .daily-word-actions {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 24px;
+    }
+    .daily-word-btn {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: 700;
+        transition: .2s ease;
+    }
+    .daily-word-btn.primary {
+        background: #a3261b;
+        color: #fff;
+    }
+    .daily-word-btn.secondary {
+        border: 1px solid #a27412;
+        color: #79550c;
+        background: #fff;
+    }
+    .daily-word-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 16px rgba(0,0,0,.12);
+    }
+    @media (max-width: 640px) {
+        .daily-reading-grid { grid-template-columns: 1fr; }
+        .daily-word-section { padding: 48px 0; }
+        .daily-reading-item p { font-size: 16px; }
+    }
+
 </style>
 
 <body>
@@ -327,7 +473,72 @@ Greetings to you in the holy and precious name of our Lord and Savior! We are ov
     
     <!-- bg_fix -->
     
-    <section class="cnt_blue_sec services">
+    
+<!-- Today's Tamil Mass Readings -->
+<section class="daily-word-section" id="daily-bible-readings">
+    <div class="container">
+        <div class="section_title_container">
+            <div class="section_image">
+                <img style="width:45px;height:45px;" src="./images/church_1.png.webp" alt="Church symbol">
+            </div>
+            <div class="section_title">
+                <h2>இன்றைய இறைவார்த்தை</h2>
+            </div>
+            <div class="section_subtitle" style="font-weight:700;color:#a27412;">
+                Today's Tamil Mass Readings
+            </div>
+        </div>
+
+        <div class="daily-word-card">
+            <div class="daily-word-kicker">தினசரி திருப்பலி வாசகங்கள்</div>
+            <h2 class="daily-word-heading">இறைவார்த்தையால் வாழ்வை ஒளிரச் செய்வோம்</h2>
+            <p class="daily-word-date" id="daily-reading-date">
+                28 நவம்பர் 2026 • சனிக்கிழமை
+            </p>
+
+            <div class="daily-reading-grid">
+                <article class="daily-reading-item">
+                    <h3>முதல் வாசகம்</h3>
+                    <p>திருவெளிப்பாடு 22:1–7</p>
+                </article>
+                <article class="daily-reading-item">
+                    <h3>பதிலுரைப் பாடல்</h3>
+                    <p>திருப்பாடல் 95:1–2, 3–5, 6–7</p>
+                </article>
+                <article class="daily-reading-item">
+                    <h3>நற்செய்திக்கு முன் வாழ்த்தொலி</h3>
+                    <p>லூக்கா 21:36</p>
+                </article>
+                <article class="daily-reading-item">
+                    <h3>நற்செய்தி</h3>
+                    <p>லூக்கா 21:34–36</p>
+                </article>
+            </div>
+
+            <div class="daily-word-reflection">
+                <strong>இன்றைய சிந்தனை</strong>
+                விழிப்புடன் இருந்து எப்போதும் இறைவனிடம் வேண்டுங்கள்.
+                நம் இதயங்களை இறைவனின் அருளிலும் அன்பிலும் நிலைநிறுத்துவோம்.
+            </div>
+
+            <div class="daily-word-actions">
+                <a class="daily-word-btn primary"
+                   href="https://www.catholicgallery.org/tamil-mass-readings-today/"
+                   target="_blank" rel="noopener noreferrer">
+                    முழு திருப்பலி வாசகங்களை வாசிக்க
+                </a>
+                <a class="daily-word-btn secondary" href="#daily-bible-readings">
+                    இன்றைய வாசகங்கள்
+                </a>
+            </div>
+            <p style="text-align:center;color:#8b806e;font-size:13px;margin:18px 0 0;">
+                வாசகக் குறிப்புகள்: Catholic Gallery
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="cnt_blue_sec services">
       <div class="">
 		<div class="services_background parallax-window" data-parallax="scroll" data-image-src="images/services.jpg" data-speed="0.8"></div>
 		<div class="container">
