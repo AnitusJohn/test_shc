@@ -44,6 +44,50 @@
 
 </head>
 <style>
+
+    .cnt_blue_sec {
+    background-image: url('./images/banner/old-church-gummidipoondi-.png');
+    background-repeat: no-repeat;
+}
+
+/* Full width church background */
+.cnt_blue_sec.services {
+    width: 100%;
+    min-height: 500px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.55),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url('./images/banner/old-church-gummidipoondi-.png');
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+/* Keep content above background */
+.cnt_blue_sec.services .container {
+    position: relative;
+    z-index: 2;
+}
+
+/* Remove conflicting parallax background */
+.cnt_blue_sec.services .services_background {
+    display: none;
+}
+@media (max-width: 768px) {
+    .cnt_blue_sec.services {
+        min-height: 600px;
+        background-position: center center;
+        background-size: cover;
+    }
+}
     section{
         padding: 60px 0;
     }
@@ -98,40 +142,9 @@
   -o-transition: all 200ms ease;
   transition: all 200ms ease;
 }
-.cnt_blue_sec {
+.cnt_blue_sec{
     background-image: url('./images/banner/old-church-gummidipoondi-.png');
-    background-repeat: no-repeat;
-}
-/* Full width church background */
-.cnt_blue_sec.services {
-    width: 100%;
-    min-height: 500px;
-
-    background-image:
-        linear-gradient(
-            rgba(0, 0, 0, 0.55),
-            rgba(0, 0, 0, 0.65)
-        ),
-        url('./images/banner/old-church-gummidipoondi-.png');
-
-    background-size: cover;
-    background-position: center center;
-    background-repeat: no-repeat;
-
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-}
-
-/* Keep content above background */
-.cnt_blue_sec.services .container {
-    position: relative;
-    z-index: 2;
-}
-
-/* Remove conflicting parallax background */
-.cnt_blue_sec.services .services_background {
-    display: none;
+background-repeat: no-repeat;
 }
 
     /* Today's Tamil Mass Readings */
@@ -474,69 +487,12 @@ Greetings to you in the holy and precious name of our Lord and Savior! We are ov
     <!-- bg_fix -->
     
     
-<!-- Today's Tamil Mass Readings -->
-<section class="daily-word-section" id="daily-bible-readings">
-    <div class="container">
-        <div class="section_title_container">
-            <div class="section_image">
-                <img style="width:45px;height:45px;" src="./images/church_1.png.webp" alt="Church symbol">
-            </div>
-            <div class="section_title">
-                <h2>இன்றைய இறைவார்த்தை</h2>
-            </div>
-            <div class="section_subtitle" style="font-weight:700;color:#a27412;">
-                Today's Tamil Mass Readings
-            </div>
-        </div>
-
-        <div class="daily-word-card">
-            <div class="daily-word-kicker">தினசரி திருப்பலி வாசகங்கள்</div>
-            <h2 class="daily-word-heading">இறைவார்த்தையால் வாழ்வை ஒளிரச் செய்வோம்</h2>
-            <p class="daily-word-date" id="daily-reading-date">
-                28 நவம்பர் 2026 • சனிக்கிழமை
-            </p>
-
-            <div class="daily-reading-grid">
-                <article class="daily-reading-item">
-                    <h3>முதல் வாசகம்</h3>
-                    <p>திருவெளிப்பாடு 22:1–7</p>
-                </article>
-                <article class="daily-reading-item">
-                    <h3>பதிலுரைப் பாடல்</h3>
-                    <p>திருப்பாடல் 95:1–2, 3–5, 6–7</p>
-                </article>
-                <article class="daily-reading-item">
-                    <h3>நற்செய்திக்கு முன் வாழ்த்தொலி</h3>
-                    <p>லூக்கா 21:36</p>
-                </article>
-                <article class="daily-reading-item">
-                    <h3>நற்செய்தி</h3>
-                    <p>லூக்கா 21:34–36</p>
-                </article>
-            </div>
-
-            <div class="daily-word-reflection">
-                <strong>இன்றைய சிந்தனை</strong>
-                விழிப்புடன் இருந்து எப்போதும் இறைவனிடம் வேண்டுங்கள்.
-                நம் இதயங்களை இறைவனின் அருளிலும் அன்பிலும் நிலைநிறுத்துவோம்.
-            </div>
-
-            <div class="daily-word-actions">
-                <a class="daily-word-btn primary"
-                   href="https://www.catholicgallery.org/tamil-mass-readings-today/"
-                   target="_blank" rel="noopener noreferrer">
-                    முழு திருப்பலி வாசகங்களை வாசிக்க
-                </a>
-                <a class="daily-word-btn secondary" href="#daily-bible-readings">
-                    இன்றைய வாசகங்கள்
-                </a>
-            </div>
-            <p style="text-align:center;color:#8b806e;font-size:13px;margin:18px 0 0;">
-                வாசகக் குறிப்புகள்: Catholic Gallery
-            </p>
-        </div>
-    </div>
-</section>
+<!-- Automatic Tamil Mass Readings -->
+<section class="daily-word-section" id="daily-bible-readings"><div class="container">
+<div class="section_title_container"><div class="section_image"><img style="width:45px;height:45px;" src="./images/church_1.png.webp" alt="Church symbol"></div><div class="section_title"><h2>இன்றைய இறைவார்த்தை</h2></div><div class="section_subtitle" style="font-weight:700;color:#a27412;">Today's Tamil Mass Readings</div></div>
+<div class="daily-word-card" aria-live="polite"><div class="daily-word-kicker">தினசரி திருப்பலி வாசகங்கள்</div><h2 class="daily-word-heading">இறைவார்த்தையால் வாழ்வை ஒளிரச் செய்வோம்</h2><p class="daily-word-date" id="daily-reading-date">இன்றைய வாசகங்கள் ஏற்றப்படுகின்றன...</p><p id="daily-reading-status" role="status" style="text-align:center;color:#74634a;">தயவுசெய்து காத்திருக்கவும்...</p>
+<div class="daily-reading-grid"><article class="daily-reading-item"><h3>முதல் வாசகம்</h3><p id="reading-first">ஏற்றப்படுகிறது...</p></article><article class="daily-reading-item"><h3>பதிலுரைப் பாடல்</h3><p id="reading-psalm">ஏற்றப்படுகிறது...</p></article><article class="daily-reading-item"><h3>நற்செய்திக்கு முன் வாழ்த்தொலி</h3><p id="reading-alleluia">ஏற்றப்படுகிறது...</p></article><article class="daily-reading-item"><h3>நற்செய்தி</h3><p id="reading-gospel">ஏற்றப்படுகிறது...</p></article></div>
+<div class="daily-word-reflection"><strong>இன்றைய சிந்தனை</strong><span id="daily-reading-reflection">இறைவார்த்தையை வாசித்து, அதன் வழியில் வாழ்வோம்.</span></div><div class="daily-word-actions"><a class="daily-word-btn primary" id="daily-reading-source" href="https://bible.catholicgallery.org/tamil-mass-readings-today/" target="_blank" rel="noopener noreferrer">முழு திருப்பலி வாசகங்களை வாசிக்க</a><a class="daily-word-btn secondary" href="#daily-bible-readings">இன்றைய வாசகங்கள்</a></div><p style="text-align:center;color:#8b806e;font-size:13px;margin:18px 0 0;">வாசக ஆதாரம்: <a href="https://bible.catholicgallery.org/tamil-mass-readings-today/" target="_blank" rel="noopener noreferrer">Catholic Gallery</a></p></div></div></section>
 
 <section class="cnt_blue_sec services">
       <div class="">
@@ -650,7 +606,7 @@ Greetings to you in the holy and precious name of our Lord and Savior! We are ov
                             <div class="cta-text">
                                 <h4>Call us</h4>
                                 <span></span>
-                                <div>+91 89392 60139</div>
+                                <div>+91 63858 25734</div>
                             </div>
                         </div>
                     </div>
@@ -766,7 +722,7 @@ Greetings to you in the holy and precious name of our Lord and Savior! We are ov
         </div>
     </section>
 
-    <a href="https://wa.me/918939260139?text=Hi%20May I help you with anything?" class="float" style="
+    <a href="https://wa.me/916385825734?text=Hi%20May I help you with anything?" class="float" style="
     position: fixed;
     /* color: #fff; */
     bottom: 10%;
@@ -785,6 +741,21 @@ Greetings to you in the holy and precious name of our Lord and Savior! We are ov
     <!-- <script src="./js/jquery.js"></script> -->
     <!-- <script src="./js/bootstrap.min.js"></script> -->
 
+<script>
+(async function(){
+ const ids={date:'daily-reading-date',status:'daily-reading-status',first:'reading-first',psalm:'reading-psalm',alleluia:'reading-alleluia',gospel:'reading-gospel'};
+ const e=Object.fromEntries(Object.entries(ids).map(([k,id])=>[k,document.getElementById(id)]));
+ const source='https://bible.catholicgallery.org/tamil-mass-readings-today/';
+ try{
+  const r=await fetch('/.netlify/functions/readings',{cache:'no-store'}); if(!r.ok) throw Error('HTTP '+r.status);
+  const d=await r.json(); if(!d.readings) throw Error('No readings');
+  e.date.textContent=d.date; e.first.textContent=d.readings.first; e.psalm.textContent=d.readings.psalm; e.alleluia.textContent=d.readings.alleluia; e.gospel.textContent=d.readings.gospel;
+  document.getElementById('daily-reading-source').href=d.source||source;
+  document.getElementById('daily-reading-reflection').textContent=d.reflection||'இறைவார்த்தையை மனதில் ஏற்று, அன்பிலும் நம்பிக்கையிலும் வாழ்வோம்.';
+  e.status.textContent='கடைசியாக புதுப்பிக்கப்பட்டது: '+d.updatedAt;
+ }catch(err){console.error(err);e.date.textContent=new Intl.DateTimeFormat('ta-IN',{dateStyle:'full',timeZone:'Asia/Kolkata'}).format(new Date());e.status.textContent='இன்றைய வாசகங்களைத் தானாகப் பெற முடியவில்லை. முழு வாசகங்களை Catholic Gallery-ல் படிக்கவும்.';for(const k of ['first','psalm','alleluia','gospel'])e[k].textContent='முழு வாசகங்களைப் பார்க்க கீழே உள்ள இணைப்பைத் திறக்கவும்.';}
+})();
+</script>
 </body>
 
 </html>
